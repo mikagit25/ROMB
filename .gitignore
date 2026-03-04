@@ -29,3 +29,9 @@ Pixel_6_API_34.ini
 .DS_Store
 *.log
 *.apk
+
+# iOS / Xcode
+ios/DerivedData/
+*.xcworkspace/
+*.xcuserdata/
+ios/build/
