@@ -1,0 +1,6 @@
+<resources>
+    <color name="indigo_primary">#4F46E5</color>
+    <color name="indigo_secondary">#22D3EE</color>
+    <color name="canvas_bg">#0B1021</color>
+    <color name="surface_tint">#111827</color>
+</resources>

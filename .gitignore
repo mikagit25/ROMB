@@ -1,0 +1,31 @@
+# Gradle build output
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Android SDK and emulator artifacts
+.android/
+android-sdk/
+Pixel_6_API_34.avd/
+Pixel_6_API_34.ini
+
+# Keystores
+*.keystore
+*.jks
+
+# VS Code
+.vscode/
+
+# OS / misc
+.DS_Store
+*.log
+*.apk

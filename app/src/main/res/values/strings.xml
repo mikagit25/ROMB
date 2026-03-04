@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Romb</string>
+    <string name="game_title">Romb — Lines and Cells</string>
+    <string name="board_size_label">Board size: N = %1$d</string>
+    <string name="mode_pvp">Two players</string>
+    <string name="mode_ai">Vs AI</string>
+    <string name="start_game">Start game</string>
+    <string name="reset_game">New game</string>
+    <string name="turn_label">Turn: %1$s</string>
+    <string name="score_label">Score %1$d:%2$d</string>
+    <string name="winner_x">X wins</string>
+    <string name="winner_o">O wins</string>
+    <string name="winner_draw">Draw</string>
+    <string name="goal_text">Goal: close cells with your color. A captured cell grants an extra turn.</string>
+    <string name="hint_text">After choosing mode, tap "Start game" and tap edges to draw lines.</string>
+    <string name="board_content_desc">Game board</string>
+    <string name="rules">Rules</string>
+    <string name="rules_ok">OK</string>
+    <string name="rules_body">Players take turns drawing lines on the grid. Closing a cell claims it and grants an extra move. The game ends when all edges are filled; the player with more claimed cells wins.</string>
+</resources>
