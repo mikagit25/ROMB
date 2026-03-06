@@ -29,9 +29,11 @@ Pixel_6_API_34.ini
 .DS_Store
 *.log
 *.apk
+google-services.json
 
 # iOS / Xcode
 ios/DerivedData/
 *.xcworkspace/
 *.xcuserdata/
 ios/build/
+app/google-services.json
