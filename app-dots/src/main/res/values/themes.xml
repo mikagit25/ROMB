@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Dots" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize as needed -->
+    </style>
+</resources>

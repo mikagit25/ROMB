@@ -3,9 +3,9 @@ package com.example.romb.online
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.romb.EdgeKey
-import com.example.romb.GameMode
 import com.example.romb.GameState
 import com.example.romb.buildInitialState
+import com.example.romb.core.model.GameMode
 import com.google.firebase.FirebaseNetworkException
 import com.google.firebase.firestore.ListenerRegistration
 import kotlinx.coroutines.flow.MutableStateFlow

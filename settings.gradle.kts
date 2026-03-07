@@ -16,3 +16,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Romb"
 include(":app")
+include(":app-dots")
+include(":core")

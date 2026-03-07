@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Точки</string>
+    <string name="game_title">Точки — Захват</string>
+    <string name="board_size_label">Поле: %1$d × %1$d</string>
+    <string name="start_game">Новая игра</string>
+    <string name="turn_label">Ход: %1$s</string>
+    <string name="score_label">Пленных %1$d</string>
+    <string name="hint_text">Ставьте точку на свободном пересечении. Окружайте точки соперника, чтобы пленить их и получить дополнительный ход.</string>
+    <string name="winner_x">Победил X</string>
+    <string name="winner_o">Победил O</string>
+    <string name="winner_draw">Ничья</string>
+    <string name="capture_bonus">Плен! Дополнительный ход.</string>
+    <string name="end_turn">Передать ход</string>
+</resources>

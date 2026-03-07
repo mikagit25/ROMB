@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Dots</string>
+    <string name="game_title">Dots — Capture</string>
+    <string name="board_size_label">Board: %1$d × %1$d</string>
+    <string name="start_game">New game</string>
+    <string name="turn_label">Turn: %1$s</string>
+    <string name="area_label">Area X %1$d • O %2$d</string>
+    <string name="captured_label">Taken X %1$d • O %2$d</string>
+    <string name="hint_text">Place a dot on an empty intersection. Surround opponent dots to capture them and get an extra turn.</string>
+    <string name="winner_x">X wins</string>
+    <string name="winner_o">O wins</string>
+    <string name="winner_draw">Draw</string>
+    <string name="capture_bonus">Captured! Extra turn.</string>
+    <string name="mode_pvp">Играть вдвоём</string>
+    <string name="mode_ai">Играть с ИИ</string>
+    <string name="mode_online">Играть онлайн</string>
+    <string name="color_p1">Color X</string>
+    <string name="color_p2">Color O</string>
+    <string name="settings">Settings</string>
+    <string name="background_label">Background</string>
+    <string name="apply">Apply</string>
+    <string name="cancel">Cancel</string>
+    <string name="ai_difficulty">Сложность ИИ</string>
+    <string name="ai_easy">Легко</string>
+    <string name="ai_medium">Нормально</string>
+    <string name="ai_hard">Сложно</string>
+    <string name="end_turn">Передать ход</string>
+</resources>

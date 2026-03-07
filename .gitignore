@@ -27,9 +27,16 @@ Pixel_6_API_34.ini
 
 # OS / misc
 .DS_Store
+._*
 *.log
 *.apk
 google-services.json
+
+# Gradle cache volumes / bundles
+.gradle-cache/
+.gradle-cache-*/
+gradlecache.sparsebundle/
+/ROMB
 
 # iOS / Xcode
 ios/DerivedData/

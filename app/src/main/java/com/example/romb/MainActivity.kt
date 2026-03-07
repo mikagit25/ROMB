@@ -93,16 +93,26 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
-import com.example.romb.ui.theme.CellFill
-import com.example.romb.ui.theme.DeepBackground
+import com.example.romb.core.model.BackgroundStyle
+import com.example.romb.core.model.GameMode
+import com.example.romb.core.model.Player
+import com.example.romb.core.model.PlayerColors
 import com.example.romb.ui.theme.IndigoPrimary
 import com.example.romb.ui.theme.IndigoSecondary
-import com.example.romb.ui.theme.LineEmpty
-import com.example.romb.ui.theme.RombTheme
+import com.example.romb.core.model.VisualSettings
+import com.example.romb.core.model.backgroundBrush
+import com.example.romb.core.model.colorChoices
+import com.example.romb.core.model.defaultSettings
 import com.example.romb.online.MAX_BOARD_SIZE
 import com.example.romb.online.MIN_BOARD_SIZE
 import com.example.romb.online.OnlineGameViewModel
 import com.example.romb.online.PlayerRole
+import com.example.romb.ui.theme.IndigoPrimary
+import com.example.romb.ui.theme.IndigoSecondary
+import com.example.romb.ui.theme.CellFill
+import com.example.romb.ui.theme.DeepBackground
+import com.example.romb.ui.theme.LineEmpty
+import com.example.romb.ui.theme.RombTheme
 import androidx.lifecycle.viewmodel.compose.viewModel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
@@ -124,46 +134,8 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Player(val label: String) {
-    P1("X"),
-    P2("O");
-
-    fun other(): Player = if (this == P1) P2 else P1
-}
-
-enum class GameMode { PVP, VS_AI }
-
-data class PlayerColors(val p1: Color, val p2: Color) {
-    fun forPlayer(player: Player): Color = if (player == Player.P1) p1 else p2
-}
-
-enum class BackgroundStyle { NEON, SUNSET, FOREST, DEEP }
-
-data class VisualSettings(
-    val background: BackgroundStyle,
-    val playerColors: PlayerColors,
-    val soundEnabled: Boolean,
-    val effectsEnabled: Boolean
-)
-
-private val defaultSettings = VisualSettings(
-    background = BackgroundStyle.NEON,
-    playerColors = PlayerColors(p1 = IndigoSecondary, p2 = IndigoPrimary),
-    soundEnabled = true,
-    effectsEnabled = true
-)
-
 private const val TEST_BANNER_AD_UNIT = "ca-app-pub-3940256099942544/6300978111"
 private const val TEST_INTERSTITIAL_AD_UNIT = "ca-app-pub-3940256099942544/1033173712"
-
-private val colorChoices = listOf(
-    Color(0xFF8BC34A), // green
-    Color(0xFFE91E63), // pink
-    Color(0xFF3F51B5), // indigo
-    Color(0xFFFF9800), // orange
-    Color(0xFF00BCD4), // cyan
-    Color(0xFFFDD835)  // yellow
-)
 
 data class NodeId(val r: Int, val c: Int) : Comparable<NodeId> {
     override fun compareTo(other: NodeId): Int = if (r == other.r) c - other.c else r - other.r
@@ -304,21 +276,6 @@ private suspend fun persistSettings(context: Context, settings: VisualSettings) 
         prefs[KEY_SOUND] = settings.soundEnabled
         prefs[KEY_EFFECTS] = settings.effectsEnabled
     }
-}
-
-private fun backgroundBrush(settings: VisualSettings): Brush = when (settings.background) {
-    BackgroundStyle.NEON -> Brush.verticalGradient(
-        listOf(Color(0xFF0B1224), Color(0xFF141E3A), Color(0xFF0C1833))
-    )
-    BackgroundStyle.SUNSET -> Brush.verticalGradient(
-        listOf(Color(0xFF2B0B3A), Color(0xFF7A2E52), Color(0xFFF4A261))
-    )
-    BackgroundStyle.FOREST -> Brush.verticalGradient(
-        listOf(Color(0xFF0B1C18), Color(0xFF0F3B2F), Color(0xFF144D35))
-    )
-    BackgroundStyle.DEEP -> Brush.verticalGradient(
-        listOf(Color(0xFF040404), Color(0xFF0F0F0F), Color(0xFF040404))
-    )
 }
 
 @Composable

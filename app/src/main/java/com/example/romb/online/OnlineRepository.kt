@@ -1,11 +1,11 @@
 package com.example.romb.online
 
 import com.example.romb.EdgeKey
-import com.example.romb.GameMode
 import com.example.romb.GameState
 import com.example.romb.NodeId
-import com.example.romb.Player
 import com.example.romb.buildInitialState
+import com.example.romb.core.model.GameMode
+import com.example.romb.core.model.Player
 import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.auth.ktx.auth
 import com.google.firebase.firestore.FieldValue
